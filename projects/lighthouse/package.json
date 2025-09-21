@@ -1,0 +1,11 @@
+{
+  "name": "lighthouse",
+  "version": "0.0.1",
+  "peerDependencies": {
+    "@angular/common": "^17.3.5",
+    "@angular/core": "^17.3.5"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}

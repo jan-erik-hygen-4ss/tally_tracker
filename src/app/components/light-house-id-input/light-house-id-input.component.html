@@ -1,0 +1,28 @@
+<div style="line-height: 28px;">
+      LightHouseId: <input style="width: 356px;margin-right: 5px;" [(ngModel)]="lightHouseIdInput"/>
+      <!-- <button style="width: 150px;" [ngStyle]="{backgroundColor:getButtonColor()}" (click)="setToken()">Set</button> -->
+    
+      <fic-button-green-medium 
+      *ngIf="!lightHouseIdIsSet"
+      [buttonText]="'Set Id'"
+      [xPadding]="'30px'"
+      [yPadding]="'2px'"
+      (click)="setId()">
+    </fic-button-green-medium>
+    <fic-button-green-medium  style="margin-left: 10px;"
+        *ngIf="!lightHouseIdIsSet"
+        [buttonText]="'Generate Id'"
+        [xPadding]="'30px'"
+        [yPadding]="'2px'"
+        (click)="generateId()">
+    </fic-button-green-medium>
+    <fic-button-gray-medium 
+      *ngIf="lightHouseIdIsSet"
+      [buttonText]="'Clear Id'"
+      [xPadding]="'30px'"
+      [yPadding]="'2px'"
+      (click)="clearId()">
+    </fic-button-gray-medium>
+    </div>
+    <hr/>
+    

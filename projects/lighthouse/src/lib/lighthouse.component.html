@@ -1,0 +1,58 @@
+<!--******************************************************************-->
+<!--*******************The Content Division element*******************-->
+<!--****************represents LightHouse component*******************-->
+<!--**************this is a working example component*****************-->
+<!--******************************************************************-->
+<div class="group" style="padding-bottom: 90px;">
+<!--******************************************************************-->
+<!--*******************The Content Division element*******************-->
+<!--*****************To create your own LightHouseBlob,***************-->
+<!--***************you should remove the content of this**************-->
+<!--*******************example-component from here********************-->
+<!--******************************************************************-->
+  <div style="margin-bottom: 20px;">This simple LightHouse is built on Angular 20<br /><br />
+<!--******************************************************************-->
+<!--***********This section demonstrates the values from**************-->
+<!--************supplied LightHouseListingContext object**************-->
+<!--*****See also comment inside the LightHouseDisplayContext file****-->
+<!--******************************************************************-->
+<div style="padding-bottom: 20px;">
+  <b>LightHoustListingContext</b><br />
+  {{ context?.context }} - {{ context?.entityId}} - {{ context?.entityTitle }}<br />
+  <b>LightHouseId: </b>{{ lightHouseId }}
+</div>
+<!--******************************************************************-->
+<!--**********************The Selector element************************-->
+<!--***********This is an example on using a component from***********-->
+<!--***********the imported package fourinsignt-components************-->
+<!--*********Clicking will get data for user and fields***************-->
+<!--******************************************************************-->
+    <fic-button-green-medium
+      [buttonTitle]="'Load user-data from 4insight-test'"
+      [buttonText]="'Load user-data'"
+      [xPadding]="'30px'"
+      [showSpinner]="false"
+      [bRadius]="true"
+      (click)="getDemoData()">
+    </fic-button-green-medium>
+  </div>
+<!--******************************************************************-->
+<!--*******************The Content Division element*******************-->
+<!--**********************Example sub-component***********************-->
+<!--************************Showing user-info*************************-->
+<!--******************************************************************-->
+  <div *ngIf="user != undefined">
+    <lib-user [user]="user"></lib-user>
+  </div>
+<!--******************************************************************-->
+<!--*******************The Content Division element*******************-->
+<!--**********************Exapmple sub-component**********************-->
+<!--**********Listing accessible Fields for the logged in user********-->
+<!--******************************************************************-->
+  <div *ngIf="fields != undefined">
+    <lib-fields [fields]="fields"></lib-fields>
+  </div>
+<!--******************************************************************-->
+<!--************************End of example code***********************-->
+<!--******************************************************************-->
+</div>

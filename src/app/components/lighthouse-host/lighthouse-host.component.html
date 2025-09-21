@@ -1,0 +1,37 @@
+<!--******************************************************************-->
+<!--*******************The Content Division element*******************-->
+<!--**************represents LightHouse host component****************-->
+<!--******************************************************************-->
+<div style="padding: 30px 24px;">
+  <!--******************************************************************-->
+  <!--***********************The Selector element***********************-->
+  <!--************represents input to tokenInput component**************-->
+  <!--**************containts Bearer token, do not change***************-->
+  <!--******************************************************************-->
+  <app-token-input></app-token-input>
+  <!--******************************************************************-->
+  <!--*****Represents input for lightHouseId passed from 4insight*******-->
+  <!--***************************do not change**************************-->
+  <!--******************************************************************-->
+  <app-light-house-id-input (lightHouseIdSet)="lightHouseIdSet($event)"></app-light-house-id-input>
+  <!--******************************************************************-->
+  <!--*******************The Input Selector element*********************-->
+  <!--*******represents input to project component lighthouse***********-->
+  <!--******************containts HttpClient object*********************-->
+  <!--********and LightHouse displayContext, do not change**************-->
+  <!--******************************************************************-->
+  <blob-lighthouse
+    [ngStyle]="{'display': showSpinner ? 'none':'inline'}"
+    [sharedHttp]="httpClient"
+    [context]="context"
+    [lightHouseId]="lightHouseId"
+    (showSpinner)="showSpinnerEvent($event)"
+    (protectResources)="protectResourcesRequested($event)">
+  </blob-lighthouse>
+  <div *ngIf="showSpinner">
+    <div style="position: relative; width: 250px; margin: 100px auto;">
+      <fic-svg-spinner [spinnerSize]="'150px'" [spinnerMarginLeft]="'50px'"></fic-svg-spinner>
+      <div class="text-center" style="margin-top:30px">Loading and setting up LightHouse</div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,15 @@
+{
+  "name": "lighthouse-blob",
+  "version": "1.0.0",
+  "description": "Webcomponent to be inported to 4insight",
+  "main": "karma.conf.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "LightHouse"
+  ],
+  "author": "4subsea",
+  "license": "ISC",
+  "files": ["elements.js", "styles.css"]
+}

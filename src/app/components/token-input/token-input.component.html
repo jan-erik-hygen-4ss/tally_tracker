@@ -1,0 +1,39 @@
+<!--******************************************************************-->
+<!--*******************The Content Division element*******************-->
+<!--***************represents tokenInput component********************-->
+<!--******************************************************************-->
+<div style="line-height: 28px;">
+<!--******************************************************************-->
+<!--***********************The Input element**************************-->
+<!--***********text description with bearer token input***************-->
+<!--************************do not change*****************************-->
+<!--******************************************************************-->
+  Token: <input style="width: 400px;margin-right: 5px;" [(ngModel)]="tokenInput"/>
+  <!-- <button style="width: 150px;" [ngStyle]="{backgroundColor:getButtonColor()}" (click)="setToken()">Set</button> -->
+
+<!--******************************************************************-->
+<!--**********************The Selector element************************-->
+<!--***********represents button getting from elements.js*************-->
+<!--**************(4insight ButtonGreenMediumComponent)***************-->
+<!--******************************************************************-->
+  <fic-button-green-medium
+  *ngIf="!tokenIsSet"
+  [buttonText]="'Set token'"
+  [xPadding]="'30px'"
+  [yPadding]="'2px'"
+  (click)="setToken()">
+</fic-button-green-medium>
+<!--******************************************************************-->
+<!--**********************The Selector element************************-->
+<!--***********represents button getting from elements.js*************-->
+<!--**************(4insight ButtonGreenMediumComponent)***************-->
+<!--******************************************************************-->
+  <fic-button-gray-medium
+  *ngIf="tokenIsSet"
+  [buttonText]="'Clear token'"
+  [xPadding]="'30px'"
+  [yPadding]="'2px'"
+  (click)="clearToken()">
+</fic-button-gray-medium>
+</div>
+<hr/>

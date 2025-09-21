@@ -1,0 +1,350 @@
+@import "https://use.fontawesome.com/releases/v5.12.1/css/all.css";
+@import url("https://fonts.googleapis.com/css?family=PT+Serif:400,700");
+@import url("https://fonts.googleapis.com/css?family=Open+Sans:400,700");
+
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+@import "styles_page.css";
+@import "styles_4s_colors.css";
+
+:root {
+  --footer-padding-bottom: 20px;
+}
+/* You can add global styles to this file, and also import other style files  */
+/* old background color #dad3cc*/
+body{
+    /* height: 100vh; */
+    margin: 0;
+    font-size: 14px !important;
+    background-color: var(--theme-color-light) !important;
+    font-family: var(--font-main) !important;
+}
+
+a{
+  text-decoration: none;
+}
+
+a:hover{
+  text-decoration: underline;
+}
+
+a.row{
+  text-decoration: none;
+  color: initial;
+}
+
+bs-daterangepicker-container{z-index: 5000 !important;}
+/* REDESIGNING CLASSES */
+.ui2-page-top{
+  padding-top: 1rem;
+  padding-bottom: 1.5rem;
+  padding-right: 3rem;
+  padding-left: 3rem;
+}
+.ui2-page-top-left{
+  padding-top: 1rem;
+  padding-bottom: 1.5rem;
+  padding-right: 3rem;
+  padding-left: 0;
+}
+h5.page-header {
+  padding-top: 18px;
+  color: var(--theme-text-color-body);
+  margin-bottom: 15px;
+}
+.container-surrounding {  
+  background-color: white; 
+  border-top: #bbb solid 1px; 
+  margin-top: -3px;
+  min-height: calc(100vh - 236px);
+}
+.table-row-item {
+  line-height: 40px;
+  align-items: center;
+}
+
+.form-check-input:checked,  .form-check-input:checked:focus{
+  background-color: var(--color-green) !important;
+  border-color: var(--color-green) !important;
+  --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e") !important
+}
+.form-check-input:indeterminate{
+  background-color: var(--color-green) !important;
+  border-color: var(--color-green) !important;
+}
+.form-check-input:disabled {
+  background-color: #eee !important;
+}
+.form-check-input:focus {
+  box-shadow: none !important;
+  border-color: #ddd !important;
+  --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%280, 0, 0, 0.25%29'/%3e%3c/svg%3e") !important
+}
+/* ===> REDESIGNING CLASSES */
+.popover{
+  font-family: var(--font-main) !important;
+}
+.pointer{
+  cursor: pointer;
+}
+.form-control{
+  font-size: 14px !important;
+}
+.hover-row:hover {
+  background-color: var(--color-result-list-hover);
+}
+.hover-row i{
+  opacity: 0.25;
+}
+.hover-row i.fa-angle-right, .hover-row i.fa-angle-down{
+  opacity: 1;
+}
+.hover-row:hover i{
+  opacity: 1;
+}
+.selected-row, .selected-row:hover{
+  background-color: var(--color-result-list-selected);
+}
+.result-subtext {
+  font-size: 9px;
+  color: var(--color-subtext-gray);
+  margin-top: -5px !important;
+  margin-bottom: 5px;
+}
+.btn-link, btn-link:hover{
+  color:var(--color-green) !important;
+}
+.btn-link {
+  text-decoration: none !important;
+}
+.btn-link:hover {
+  text-decoration: underline !important;
+}
+.bar {
+  width: 100%;
+}
+.smaller-font{
+  font-size: 12px;
+}
+h3, h4, h5{
+  font-family: var(--font-header);
+  font-weight: normal !important;
+}
+h3, h5{  
+  color: var(--color-header);
+}
+
+h4{
+  font-size: 18px !important;
+  color: var(--color-h4-header);
+}
+.empty-list-info{
+  color: var(--theme-text-color-body);
+  margin-top: 10px;
+}
+.fa-info-circle{
+  color: var(--theme-color-info-blue);  
+}
+.item-title{
+  font-size: 18px;
+  color: var(--color-green);
+  font-weight: 700;
+}
+.item-title-black{
+  font-size: 18px;
+  color: var(--color-item-title-black);
+  font-weight: 700;
+}
+.container-fluid{
+  padding-left:35px !important;
+  padding-top: 20px;
+  padding-bottom: var(--footer-padding-bottom);
+}
+.container {
+  padding-bottom: 120px;
+  padding-top: 20px;
+}
+.container-flexwrap {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+.container-flexwrap-content{
+  padding-left: 35px;
+  padding-top: 20px;
+  margin-right: 50px;
+  margin-bottom: 50px;
+  flex: 1;
+  overflow-x: auto;
+}
+iframe{
+  border: 0px !important;
+  background-color: white !important;
+}
+.container-padding{
+  padding: 25px;
+}
+.table-header-row {
+  border: 0;
+  border-bottom: #dddddd solid 1px;
+}
+.green-list-column-header{
+  color: var(--color-green-list-column-header);
+  text-transform: uppercase;
+}
+.theme-list-column-header{
+  color: var(--theme-text-color-header);
+  font-size: 16px;    
+  font-weight: 700;
+  text-transform: none;
+}
+.color-list-icons {
+  color: var(--color-list-icons);
+}
+.green-bottom-border{
+  border: 0;
+  border-bottom: var(--color-green) solid 1px;
+}
+.gray-bottom-border{
+  border: 0;
+  border-bottom: var(--color-gray-8) solid 1px;
+}
+.lightgray-bottom-border{
+  border: 0;
+  border-bottom: #ebebeb solid 1px;
+}
+.green-list-column-header.lightgray-bottom-border, .theme-list-column-header.lightgray-bottom-border{
+  border: 0;
+  border-bottom: #ebebeb solid 3px;
+}
+.midgray-bottom-border{
+  border: 0;
+  border-bottom: #cccccc solid 1px;
+}
+.lightgray-top-border{
+  border: 0;
+  border-top: #dddddd solid 1px;
+}
+.green-top-border{
+  /* border: 0; */
+  border-top: var(--color-green) solid 1px;
+}
+.wrapped-text{
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.pre-title {
+  color: var(--color-subtext-gray);
+  font-size: 18px;
+  margin-bottom: -5px;
+}
+.sub-title {
+  color: var(--color-subtext-gray);
+  font-size: 14px;  
+}
+.group{
+  background-color: var(--color-group-background);
+  padding: 20px;
+  /* min-height: 500px; */
+}
+.group-narrow{
+  width: 800px;
+}
+@media only screen and (max-width: 600px) {
+  .group-narrow{
+    width: auto;
+  }
+}
+.group-wide{
+  width: 1000px;
+}
+
+.group h4 {
+  font-size: 24px !important;
+  color: var(--color-header-group-h4);
+}
+
+.group .form-group {
+  margin-left: 5px;
+}
+
+.important-no-padding{
+  padding: 0 !important;
+}
+.error-text{
+  color:red;
+}
+.cancel-save {
+  float: right;
+}
+.cancel-save-nofloat {
+  line-height: initial;
+  margin-left:20px;
+}
+/* This style is for the powerbi-client element used in viewReport component */
+/* Due to the internals of the MS-library, this style can not be in the hosting component */
+.reportEmbedContainer {
+  display: contents;
+}
+
+.linear-progress {
+  overflow: hidden;
+  height: 5px;
+}
+
+.linear-progress-animation {
+  width: 600px;
+  height: 100%;
+  background: -webkit-linear-gradient(-90deg,transparent, var(--color-progress-animation), transparent); /* For Safari 5.1 to 6.0 */
+  background: -o-linear-gradient(-90deg,transparent, var(--color-progress-animation), transparent); /* For Opera 11.1 to 12.0 */
+  background: -moz-linear-gradient(-90deg,transparent, var(--color-progress-animation), transparent); /* For Firefox 3.6 to 15 */
+  background: linear-gradient(-90deg,transparent, var(--color-progress-animation), transparent); /* Standard syntax (must be last) */
+  position: relative;
+  -webkit-animation-name: linearprogress; /* Safari 4.0 - 8.0 */
+  -webkit-animation-duration: 4s; /* Safari 4.0 - 8.0 */
+  -webkit-animation-iteration-count: infinite; /* Safari 4.0 - 8.0 */
+  animation-name: linearprogress;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes linearprogress {
+  0% {
+      left: -600px;
+  }
+
+  100% {
+      left: 90vw;
+  }
+}
+.narrow-linear-progress-animation {
+  width: 400px;
+  height: 100%;
+  background: -webkit-linear-gradient(-90deg,transparent, var(--color-progress-animation), transparent); /* For Safari 5.1 to 6.0 */
+  background: -o-linear-gradient(-90deg,transparent, var(--color-progress-animation), transparent); /* For Opera 11.1 to 12.0 */
+  background: -moz-linear-gradient(-90deg,transparent, var(--color-progress-animation), transparent); /* For Firefox 3.6 to 15 */
+  background: linear-gradient(-90deg,transparent, var(--color-progress-animation), transparent); /* Standard syntax (must be last) */
+  position: relative;
+  -webkit-animation-name: narrowlinearprogress; /* Safari 4.0 - 8.0 */
+  -webkit-animation-duration: 4s; /* Safari 4.0 - 8.0 */
+  -webkit-animation-iteration-count: infinite; /* Safari 4.0 - 8.0 */
+  animation-name: narrowlinearprogress;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes narrowlinearprogress {
+  0% {
+      left: -400px;
+  }
+
+  100% {
+      left: 30vw;
+  }
+}
+
+.grid-row-height {
+  line-height:36px;
+}

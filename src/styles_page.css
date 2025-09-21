@@ -1,0 +1,16 @@
+.floating-page {
+  /* text-align: center; */
+  width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (min-width: 1400px){
+  .floating-page.container{
+    max-width: 1300px;
+  }
+}
+@media only screen and (max-width: 600px) {
+ .floating-page {
+   margin-left: 35px;
+ }
+}

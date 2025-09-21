@@ -1,0 +1,199 @@
+:root {
+  /* FONTS */
+  --font-main: 'Trebuchet MS','Lucida Grande','Lucida Sans Unicode','Lucida Sans',Tahoma,sans-serif;
+  --font-header: 'IBM Plex Sans', sans-serif;
+
+
+  /* COMPANY COLORS */
+  --color-green: #00a0af;
+  --color-blue:#002b5c;
+  --color-red:#ef7772;
+  --color-yellow:#f8ed9b;
+
+  --color-page-background: #ece9e5;
+  --color-group-background: white;
+  --color-item-title-black: #212529;
+
+  --bs-heading-color: var(--color-green);
+
+  /* SUPPORTING COLORS */
+  --color-green-success: #00AB84;
+
+  /* TOP BAR AND WAFFLE */
+  --color-top-bar-background: var(--color-dark-gray);
+  --color-top-bar-color: var(--theme-color-light);
+  --color-top-bar-text-decoration: var(--color-green);
+  --color-breadcrumbs: var(--color-green);
+
+  /* TILES */
+  --color-tile-background: white;
+  --color-tile-hover-background: var(--color-green);
+  --color-tile-hover-text: #f5f5f5;
+  --color-tile-icons: var(--color-green);
+
+  /* GREEN BUTTON */
+  --color-green-button: var(--color-green);
+
+
+
+  /* Default in propertygroups */
+  --color-header-group-h4: black;
+  /* Default on h3, h5 */
+  --color-header: var(--color-dark-gray);
+  /* Default on h4 */
+  --color-h4-header: var(--color-green);
+
+  /* GRAYS */
+  --color-gray-8: #888;
+  --color-dark-gray: #001125;
+  --color-gray-9: #999;
+  --color-light-gray: #f5f5f5;
+
+  --color-subtext-gray: var(--color-gray-9);
+
+  /* NAVIGATION MENU */
+  --color-navigation-1: White;
+  --color-navigation-1-active: var(--color-dark-gray);
+  --color-navigation-1-hover: #dedede;
+
+  --color-navigation-2: #eeeeee;
+  --color-navigation-2-active: var(--color-gray-9);
+  --color-navigation-2-hover: #dedede;
+
+  --color-navigation-text: black;
+  --color-navigation-text-active: white;
+  --color-navigation-text-hover: black;
+  --color-navigation2-text: black;
+
+  --color-navigation-border-hover: #000;
+  --color-navigation-border-active: #000;
+  --border-navigation-width: 0px;
+  --padding-bordered-navigation: 15px;
+  --margin-top-floating-menu: 2px;
+
+  /* RESULT-LIST */
+  --color-result-list-hover: #E6F6F7; /*#ededed;*/
+  --color-green-list-column-header: var(--color-green);
+  --color-list-icons: var(--color-green);
+  --color-result-list-selected: #CCECEF;
+
+  /* DOCUMENTS MODE BAR */
+  --color-modebar-background: #f8f8f8;
+
+  /* PROPERTY-VALUES TOOLS */
+  --color-property-values-tools: var(--color-green);
+
+  /* FOOTER BAR */
+  --color-footer: #012B5D;
+
+  /* PROGRESS ANIMATION */
+  --color-progress-animation: var(--color-green);
+
+
+  /* BOOTSTRAP DESIGN COLORS */
+  --theme-text-color-body : #002023;
+  --theme-text-color-header : #002023;
+  --theme-text-color-muted : #A8A9A5;
+  --theme-color-light: #F8F9FA;
+  --theme-color-light-border: #e5e5e5; /*The color is a good match as border around the light color */
+  --theme-color-info-blue: #00A3E0;
+    /* ICON IMAGES */
+    --svg-vessel: url(assets/svg-converts/vessel.svg);
+
+    --svg-field: url(assets/svg-converts/fields.svg);
+  
+    --svg-asset: url(assets/svg-converts/Asset.svg);
+    --svg-data-analytics: url(assets/svg-converts/data-analytics.svg);
+    --svg-campaign: url(assets/svg-converts/campaign.svg);
+  
+    --svg-lighthouse: url(assets/svg-converts/lighthouse.svg);
+  
+    --svg-flowlines: url(assets/svg-icons/WT-ICO-Flowlines.svg);
+    --svg-risers: url(assets/svg-icons/WT-ICO-Risers.svg);
+    --svg-steelpipes: url(assets/svg-icons/WT-ICO-Steelpipes.svg);
+    --svg-umbilicals: url(assets/svg-icons/WT-ICO-Umbilicals.svg);
+    --svg-valve: url(assets/svg-converts/valve.svg);
+    --svg-well: url(assets/svg-converts/well.svg);
+    --svg-instrument: url(assets/svg-converts/instrument.svg);
+  
+  
+    --svg-timeseries: url(assets/svg-converts/timeseries-admin.svg);
+}
+
+.logo-div{
+  float: left;
+  height: 40px;
+  margin-left: 50px;
+}
+
+.logo-img{
+  background: var(--svg-4i_logo) no-repeat 0 0;
+  min-width: 100px;
+  background-position-y: 8px;
+  display: inline-block;
+  height: 35px !important;
+  margin-right: 80px;
+}
+
+.logo-img:hover{
+  text-decoration: none !important;
+  border-bottom:  var(--color-green) ;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+}
+
+.bottom.logo.bar {
+  position: fixed;
+  bottom: 1.2em;
+  height: 2.7em;
+  background: var(--png-4ss-logo) no-repeat center var(--color-page-background);
+  background-size: 97px;
+}
+
+.floating-page-header {
+  color: var(--color-green);
+}
+
+.color-menu-chevron {
+  color: var(--color-green);
+}
+
+.color-gray {
+  color: var(--color-gray-8);
+}
+.color-lightgray {
+  color: #dddddd;
+}
+.color-green {
+  color: var(--color-green);
+}
+.color-blue {
+  color: var(--color-blue);
+}
+.color-red {
+  color: var(--color-red);
+}
+.color-green-success{
+  color: var(--color-green-success);
+}
+.background-red {
+  background-color: var(--color-red);
+}
+.background-yellow {
+  background-color: var(--color-yellow);
+}
+.background-green {
+  background-color: var(--color-green);
+}
+.background-blue {
+  background-color: var(--color-blue);
+}
+.background-gray {
+  background-color: var(--color-gray-8);
+}
+.background-blue-extra {
+  background-color: #009ddc;
+}
+.background-group {
+  background-color: var(--color-group-background);
+}
